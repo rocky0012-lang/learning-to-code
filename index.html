@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Posts & Comments - Mock CRUD</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>Posts (Mock CRUD)</h1>
+
+      <section class="new-post">
+        <h2>Create Post</h2>
+        <form id="post-form">
+          <input id="post-title" placeholder="Title" required />
+          <textarea id="post-body" placeholder="Body" required></textarea>
+          <button type="submit">Create Post</button>
+        </form>
+      </section>
+
+      <section class="posts">
+        <h2>All Posts</h2>
+        <ul id="posts-list"></ul>
+      </section>
+    </main>
+
+    <template id="post-template">
+      <li class="post">
+        <h3 class="post-title"></h3>
+        <p class="post-body"></p>
+        <div class="post-actions">
+          <button data-action="edit">Edit</button>
+          <button data-action="delete">Delete</button>
+        </div>
+
+        <div class="comments">
+          <h4>Comments</h4>
+          <ul class="comments-list"></ul>
+          <form class="comment-form">
+            <input class="comment-author" placeholder="Your name" required />
+            <input class="comment-body" placeholder="Comment" required />
+            <button type="submit">Add Comment</button>
+          </form>
+        </div>
+      </li>
+    </template>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
