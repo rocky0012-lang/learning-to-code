@@ -29,6 +29,17 @@
   function nextId(items){
     return items.length ? Math.max(...items.map(i=>i.id))+1 : 1;
   }
+  
+  const movies = [
+    {
+      title: "spider-man",
+      image: "https://example.com",
+      Rating: "· 4.5"
+    }
+  ];
+
+  const container = document.getElementsByClassName('movie-card')
+    
 
   const db = {
     getPosts(){
